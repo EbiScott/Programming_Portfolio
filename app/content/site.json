@@ -194,7 +194,7 @@
       "image": ""
     },
     {
-      "index": "P.08",
+      "index": "P.07",
       "title": "Nocturne Hotel",
       "kind": "Hospitality site",
       "status": "Shipped",
@@ -219,7 +219,7 @@
       "image": ""
     },
     {
-      "index": "P.09",
+      "index": "P.08",
       "title": "Herbarium House",
       "kind": "Hotel and spa site",
       "status": "Shipped",
@@ -244,7 +244,7 @@
       "image": ""
     },
     {
-      "index": "P.10",
+      "index": "P.09",
       "title": "Atlas Foundry",
       "kind": "Design and build site",
       "status": "Shipped",
@@ -269,7 +269,7 @@
       "image": ""
     },
     {
-      "index": "P.11",
+      "index": "P.10",
       "title": "Monarch Markets",
       "kind": "Fintech site",
       "status": "Shipped",
@@ -294,7 +294,7 @@
       "image": ""
     },
     {
-      "index": "P.12",
+      "index": "P.11",
       "title": "Overprint Studio",
       "kind": "Creative studio site",
       "status": "Shipped",
@@ -319,7 +319,7 @@
       "image": ""
     },
     {
-      "index": "P.13",
+      "index": "P.12",
       "title": "The Lagos Ledger",
       "kind": "Media site",
       "status": "Shipped",
@@ -339,6 +339,48 @@
         {
           "label": "Source",
           "href": "https://github.com/EbiScott/Company_Websites/tree/main/lagos-ledger"
+        }
+      ],
+      "image": ""
+    },
+    {
+      "index": "P.13",
+      "title": "Sáré Courier",
+      "kind": "Courier site",
+      "status": "Shipped",
+      "summary": "A Lagos courier site built around a waybill and a tracking record.",
+      "detail": "Five pages covering services, coverage, a sample waybill lookup, and a pickup form, with local photography and no build step.",
+      "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Vercel"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "href": "https://github.com/EbiScott/Company_Websites/tree/main/sare"
+        }
+      ],
+      "image": ""
+    },
+    {
+      "index": "P.14",
+      "title": "Ikoko",
+      "kind": "Kitchen and delivery site",
+      "status": "Shipped",
+      "summary": "A combined kitchen and courier site with a menu, delivery zones, and a plate builder.",
+      "detail": "Five pages, a live kitchen ticket, local food photography, and a sample delivery record, in plain HTML, CSS, and JavaScript.",
+      "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Vercel"
+      ],
+      "links": [
+        {
+          "label": "Source",
+          "href": "https://github.com/EbiScott/Company_Websites/tree/main/ikoko"
         }
       ],
       "image": ""
