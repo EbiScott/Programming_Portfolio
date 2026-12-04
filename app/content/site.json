@@ -358,6 +358,10 @@
       ],
       "links": [
         {
+          "label": "Live site",
+          "href": "https://sare-theta.vercel.app/"
+        },
+        {
           "label": "Source",
           "href": "https://github.com/EbiScott/Company_Websites/tree/main/sare"
         }
@@ -378,6 +382,10 @@
         "Vercel"
       ],
       "links": [
+        {
+          "label": "Live site",
+          "href": "https://ikoko-phi.vercel.app/"
+        },
         {
           "label": "Source",
           "href": "https://github.com/EbiScott/Company_Websites/tree/main/ikoko"
