@@ -72,7 +72,9 @@
           "href": "https://github.com/EbiScott/Tether"
         }
       ],
-      "image": ""
+      "image": "",
+      "practicality": 6,
+      "gig": false
     },
     {
       "index": "P.02",
@@ -94,7 +96,9 @@
           "href": "#contact"
         }
       ],
-      "image": ""
+      "image": "",
+      "practicality": 8,
+      "gig": false
     },
     {
       "index": "P.03",
@@ -115,7 +119,9 @@
           "href": "https://github.com/C-SharpMinor/Project-Power"
         }
       ],
-      "image": ""
+      "image": "",
+      "practicality": 9,
+      "gig": false
     },
     {
       "index": "P.04",
@@ -141,7 +147,9 @@
           "href": "https://github.com/EbiScott/Parrot"
         }
       ],
-      "image": ""
+      "image": "",
+      "practicality": 7,
+      "gig": false
     },
     {
       "index": "P.05",
@@ -170,7 +178,9 @@
           "href": "https://t.me/ebi_audio_bot"
         }
       ],
-      "image": ""
+      "image": "",
+      "practicality": 8,
+      "gig": false
     },
     {
       "index": "P.06",
@@ -191,7 +201,9 @@
           "href": "https://github.com/EbiScott/HASH"
         }
       ],
-      "image": ""
+      "image": "",
+      "practicality": 5,
+      "gig": false
     },
     {
       "index": "P.07",
@@ -216,7 +228,9 @@
           "href": "https://github.com/EbiScott/Company_Websites/tree/main/nocturne-hotel"
         }
       ],
-      "image": ""
+      "image": "",
+      "practicality": 8,
+      "gig": false
     },
     {
       "index": "P.08",
@@ -241,7 +255,9 @@
           "href": "https://github.com/EbiScott/Company_Websites/tree/main/herbarium-house"
         }
       ],
-      "image": ""
+      "image": "",
+      "practicality": 8,
+      "gig": false
     },
     {
       "index": "P.09",
@@ -266,7 +282,9 @@
           "href": "https://github.com/EbiScott/Company_Websites/tree/main/atlas-foundry"
         }
       ],
-      "image": ""
+      "image": "",
+      "practicality": 8,
+      "gig": false
     },
     {
       "index": "P.10",
@@ -291,7 +309,9 @@
           "href": "https://github.com/EbiScott/Company_Websites/tree/main/monarch-markets"
         }
       ],
-      "image": ""
+      "image": "",
+      "practicality": 8,
+      "gig": false
     },
     {
       "index": "P.11",
@@ -316,7 +336,9 @@
           "href": "https://github.com/EbiScott/Company_Websites/tree/main/overprint-studio"
         }
       ],
-      "image": ""
+      "image": "",
+      "practicality": 8,
+      "gig": false
     },
     {
       "index": "P.12",
@@ -341,7 +363,9 @@
           "href": "https://github.com/EbiScott/Company_Websites/tree/main/lagos-ledger"
         }
       ],
-      "image": ""
+      "image": "",
+      "practicality": 8,
+      "gig": false
     },
     {
       "index": "P.13",
@@ -366,7 +390,9 @@
           "href": "https://github.com/EbiScott/Company_Websites/tree/main/sare"
         }
       ],
-      "image": ""
+      "image": "",
+      "practicality": 8,
+      "gig": false
     },
     {
       "index": "P.14",
@@ -391,7 +417,194 @@
           "href": "https://github.com/EbiScott/Company_Websites/tree/main/ikoko"
         }
       ],
-      "image": ""
+      "image": "",
+      "practicality": 8,
+      "gig": false
+    },
+    {
+      "index": "P.15",
+      "title": "Mr E",
+      "kind": "Client work · Gig",
+      "status": "Shipped",
+      "summary": "A live portfolio site for a journalist and writer.",
+      "detail": "A client portfolio covering biography, selected reporting, awards, media appearances, and contact. Built as a static Astro site with Decap CMS so the owner can edit content without touching code, deployed on a Cloudflare Worker and managed through Turbo.",
+      "stack": [
+        "Astro",
+        "Decap CMS",
+        "Turbo",
+        "Cloudflare Workers"
+      ],
+      "links": [
+        {
+          "label": "Live site",
+          "href": "https://eromoegbejule.ebiscott.workers.dev"
+        },
+        {
+          "label": "Repository",
+          "href": "https://github.com/EbiScott/Mr-E"
+        }
+      ],
+      "image": "",
+      "practicality": 9,
+      "gig": true
+    },
+    {
+      "index": "P.16",
+      "title": "SafeCO",
+      "kind": "ICS safety monitor",
+      "status": "Shipped",
+      "summary": "A process-aware ICS monitor that catches commands Modbus accepts but a plant cannot safely execute.",
+      "detail": "SafeCO checks Modbus TCP commands against live plant state, catching a pump start with its inlet closed even though the protocol accepts the command. It explains the evidence and the next check to the operator, and preserves every event in a SHA-256 hash chain. Built with BTA-NG for ICSC 2026.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "SQLite",
+        "Modbus TCP",
+        "ICS/OT"
+      ],
+      "links": [
+        {
+          "label": "Repository",
+          "href": "https://github.com/BTA-NG/SafeCO"
+        }
+      ],
+      "image": "",
+      "practicality": 9,
+      "gig": false
+    },
+    {
+      "index": "P.17",
+      "title": "U-Tracker",
+      "kind": "Personal system",
+      "status": "In progress",
+      "summary": "A scholarship tracker that turns scattered deadlines into a Telegram-driven plan.",
+      "detail": "A tracker for the 2028 scholarship intake: one spreadsheet for deadlines, requirements, documents, referees, and candidates; a Python discovery pipeline for new programmes; and a Telegram bot plus Cloudflare Worker for reminders. Built around Google Sheets so the applicant can still edit everything by hand.",
+      "stack": [
+        "Python",
+        "Google Sheets",
+        "Cloudflare Workers",
+        "Telegram"
+      ],
+      "links": [
+        {
+          "label": "Code on request",
+          "href": "#contact"
+        }
+      ],
+      "image": "",
+      "practicality": 8,
+      "gig": false
+    },
+    {
+      "index": "P.18",
+      "title": "CentFuchs",
+      "kind": "Mobile app",
+      "status": "Spec",
+      "summary": "An offline-first personal finance app with a fixed budget plan and voice entry.",
+      "detail": "A personal finance app built around a fixed budget rather than a generic ledger. The spec covers offline-first storage, voice entry, and a small set of weekly decisions. Implementation starts with the budget engine and its tests.",
+      "stack": [
+        "Expo",
+        "React Native",
+        "TypeScript",
+        "SQLite"
+      ],
+      "links": [
+        {
+          "label": "Spec on request",
+          "href": "#contact"
+        }
+      ],
+      "image": "",
+      "practicality": 7,
+      "gig": false
+    },
+    {
+      "index": "P.19",
+      "title": "Credential Platform",
+      "kind": "Product spec",
+      "status": "Spec",
+      "summary": "A verified credential registry for confirming claims against trusted sources.",
+      "detail": "A platform for issuing and checking credentials that link back to a trusted source. The architecture and data schema are complete; the MVP is auth, credential CRUD, link confirmation, and one verified source before anything else.",
+      "stack": [
+        "FastAPI",
+        "PostgreSQL",
+        "TypeScript"
+      ],
+      "links": [
+        {
+          "label": "Spec on request",
+          "href": "#contact"
+        }
+      ],
+      "image": "",
+      "practicality": 5,
+      "gig": false
+    },
+    {
+      "index": "P.20",
+      "title": "MangaApp",
+      "kind": "Learning app",
+      "status": "In progress",
+      "summary": "A React Native manga reader with source plugins and a vertical reader.",
+      "detail": "A mobile reader built to learn React Native and plugin-based content sources. Phases 1-5 are built; the vertical reader still fails after the first page, and the library, settings, and source plugins remain.",
+      "stack": [
+        "React Native",
+        "Expo",
+        "TypeScript"
+      ],
+      "links": [
+        {
+          "label": "Repository",
+          "href": "https://github.com/EbiScott/MangaApp"
+        }
+      ],
+      "image": "",
+      "practicality": 4,
+      "gig": false
+    },
+    {
+      "index": "P.21",
+      "title": "Enkrateia",
+      "kind": "Mobile app",
+      "status": "In progress",
+      "summary": "A private accountability app for breaking habits and tracking streaks.",
+      "detail": "A local-first accountability app. The source is complete and six test suites pass; the Android APK and Drive backup still need to be verified before it can ship.",
+      "stack": [
+        "React Native",
+        "Expo",
+        "TypeScript"
+      ],
+      "links": [
+        {
+          "label": "Repository",
+          "href": "https://github.com/EbiScott/Enkrateia"
+        }
+      ],
+      "image": "",
+      "practicality": 6,
+      "gig": false
+    },
+    {
+      "index": "P.22",
+      "title": "Kalos",
+      "kind": "Mobile app",
+      "status": "In progress",
+      "summary": "A local-first AI companion with a Cloudflare proxy.",
+      "detail": "An Expo app paired with a Cloudflare Worker proxy for model calls. The proxy is live; the Android build is blocked on the local Java toolchain and the Expo/Node compatibility issue.",
+      "stack": [
+        "React Native",
+        "Expo",
+        "Cloudflare Workers"
+      ],
+      "links": [
+        {
+          "label": "Code on request",
+          "href": "#contact"
+        }
+      ],
+      "image": "",
+      "practicality": 4,
+      "gig": false
     }
   ],
   "skills": [

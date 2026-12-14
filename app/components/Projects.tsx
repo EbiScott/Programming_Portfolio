@@ -1,4 +1,4 @@
-import { projects } from "../content/site";
+import { rankedProjects } from "../content/site";
 import SectionHeading from "./SectionHeading";
 import Tile from "./Tile";
 
@@ -12,14 +12,30 @@ export default function Projects() {
           titleId="projects-heading"
         />
 
+        <p className="work__note">
+          Ranked by how directly the work solves a real-world problem. Client
+          work is weighted up.
+        </p>
+
         <ol className="work">
-          {projects.map((p) => (
+          {rankedProjects.map((p, i) => (
             <li className="work__item" key={p.index}>
               <div className="work__meta">
-                <span className="work__index">{p.index}</span>
+                <span className="work__rank">Rank</span>
+                <span className="work__index">
+                  {String(i + 1).padStart(2, "0")}
+                </span>
+                <span className="work__kind">
+                  Practicality {p.practicality}/10
+                </span>
+                {p.gig && <span className="work__gig">Gig</span>}
                 <span className="work__kind">{p.kind}</span>
                 <span
-                  className={`work__status${p.status === "Shipped" ? " is-shipped" : ""}`}
+                  className={[
+                    "work__status",
+                    p.status === "Shipped" ? "is-shipped" : "",
+                    p.status === "Prototype" ? "is-prototype" : "",
+                  ].join(" ")}
                 >
                   {p.status}
                 </span>

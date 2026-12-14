@@ -43,7 +43,7 @@ export type Experience = {
   note: string;
 };
 
-export type ProjectStatus = "Shipped" | "In progress";
+export type ProjectStatus = "Shipped" | "Prototype" | "In progress" | "Spec";
 
 export type Project = {
   index: string;
@@ -55,7 +55,18 @@ export type Project = {
   stack: string[];
   links: { label: string; href: string }[];
   image?: string;
+  /** How directly the work solves a real-world problem, from 1 to 10. */
+  practicality: number;
+  /** Client work gets a ranking boost. */
+  gig?: boolean;
 };
+
+const GIG_BOOST = 4;
+
+/** Practicality first; gigs rise; index breaks ties. */
+export function projectScore(project: Project): number {
+  return project.practicality + (project.gig ? GIG_BOOST : 0);
+}
 
 export type Skill = { label: string; icon?: string };
 export type SkillGroup = { heading: string; blurb: string; skills: Skill[] };
@@ -91,3 +102,7 @@ export const {
   certs,
   posts,
 } = site;
+
+export const rankedProjects = [...projects].sort(
+  (a, b) => projectScore(b) - projectScore(a) || a.index.localeCompare(b.index),
+);

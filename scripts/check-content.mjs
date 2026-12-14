@@ -24,8 +24,14 @@ site.projects?.forEach((project, i) => {
   need(project.index, `projects[${i}].index`);
   need(project.title, `projects[${i}].title`);
   need(project.summary, `projects[${i}].summary`);
-  if (project.status !== "Shipped" && project.status !== "In progress") {
-    errors.push(`projects[${i}].status must be Shipped or In progress`);
+  if (!["Shipped", "Prototype", "In progress", "Spec"].includes(project.status)) {
+    errors.push(`projects[${i}].status must be Shipped, Prototype, In progress, or Spec`);
+  }
+  if (!Number.isInteger(project.practicality) || project.practicality < 1 || project.practicality > 10) {
+    errors.push(`projects[${i}].practicality must be an integer from 1 to 10`);
+  }
+  if (project.gig !== undefined && typeof project.gig !== "boolean") {
+    errors.push(`projects[${i}].gig must be a boolean when set`);
   }
   if (!Array.isArray(project.stack) || project.stack.length === 0) {
     errors.push(`projects[${i}].stack must not be empty`);

@@ -558,6 +558,12 @@ ol {
    Work
 --------------------------------------------------------------------------- */
 
+.work__note {
+  max-width: 60ch;
+  margin: 1.25rem 0 1.75rem;
+  color: #3a3933;
+}
+
 .work {
   border-top: 3px solid var(--ink);
 }
@@ -590,14 +596,20 @@ ol {
   letter-spacing: -0.04em;
 }
 
+.work__rank,
 .work__kind,
-.work__status {
+.work__status,
+.work__gig {
   font-family: var(--font-mono), ui-monospace, monospace;
   font-size: 0.6rem;
   font-weight: 600;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--dim);
+}
+
+.work__rank {
+  color: var(--accent);
 }
 
 .work__status {
@@ -609,6 +621,18 @@ ol {
 .work__status.is-shipped {
   background: var(--ink);
   color: var(--bone);
+}
+
+.work__status.is-prototype {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--bone);
+}
+
+.work__gig {
+  background: var(--accent);
+  color: var(--bone);
+  padding: 0.2rem 0.4rem;
 }
 
 .work__body {

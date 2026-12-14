@@ -242,7 +242,7 @@ function renderExperience(panel) {
 }
 
 function renderProjects(panel) {
-  panel.append(panelHead("Projects", 'Mark a project "Shipped" to flag it as complete; "In progress" shows a quieter badge.'));
+  panel.append(panelHead("Projects", 'Ranked by real-world practicality. Set 1-10, tick Gig for client work, and use the up/down controls for tie-breaks.'));
   state.projects.forEach((pr, i) => {
     const linksBox = h("div", {});
     pr.links.forEach((l, li) => {
@@ -263,9 +263,16 @@ function renderProjects(panel) {
           textField("Kind", pr.kind, (v) => { pr.kind = v; markDirty(); }, { placeholder: "Tool / Advisory…" }),
           selectField("Status", pr.status, [
             { value: "Shipped", label: "Shipped (complete)" },
+            { value: "Prototype", label: "Prototype" },
             { value: "In progress", label: "In progress" },
+            { value: "Spec", label: "Spec" },
           ], (v) => { pr.status = v; markDirty(); }),
+          textField("Practicality (1-10)", pr.practicality ?? 5, (v) => {
+            pr.practicality = Math.max(1, Math.min(10, Number(v) || 1));
+            markDirty();
+          }, { type: "number" }),
         ),
+        checkboxRow("Client work (gig) - ranks higher", pr.gig, (v) => { pr.gig = v; markDirty(); }),
         textField("Summary (one line)", pr.summary, (v) => { pr.summary = v; markDirty(); }),
         textField("Detail", pr.detail, (v) => { pr.detail = v; markDirty(); }, { textarea: true }),
         h("div", { class: "field" }, h("label", {}, "Stack"),
@@ -283,7 +290,7 @@ function renderProjects(panel) {
     );
   });
   panel.append(addButton("Add project", () => {
-    state.projects.push({ index: "", title: "", kind: "", status: "In progress", summary: "", detail: "", stack: [], links: [], image: "" });
+    state.projects.push({ index: "", title: "", kind: "", status: "In progress", summary: "", detail: "", stack: [], links: [], image: "", practicality: 5, gig: false });
     markDirty(); render();
   }));
 }
